@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LifeQuest</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<header>
+
+<h1>🚀 LifeQuest</h1>
+
+<p>Level Up Your Real Life</p>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero-card">
+
+<div class="avatar">
+⚔️
+</div>
+
+<div class="hero-info">
+
+<h2 id="levelText">
+Level 1 - Beginner
+</h2>
+
+<p id="quote">
+Small progress is still progress.
+</p>
+
+<div class="xp-bar">
+<div id="xpFill"></div>
+</div>
+
+<p id="xpText">0 XP</p>
+
+<p id="nextLevelText">
+500 XP to next level
+</p>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat-card">
+<i class="ti ti-bolt"></i>
+<h2 id="totalXP">0</h2>
+<p>Total XP</p>
+</div>
+
+<div class="stat-card">
+<i class="ti ti-list-check"></i>
+<h2 id="activityCount">0</h2>
+<p>Activities</p>
+</div>
+
+<div class="stat-card">
+<i class="ti ti-clock"></i>
+<h2 id="minutesCount">0</h2>
+<p>Minutes</p>
+</div>
+
+<div class="stat-card">
+<i class="ti ti-flame"></i>
+<h2 id="streakCount">0</h2>
+<p>Day Streak</p>
+</div>
+
+</section>
+
+<!-- ADD ACTIVITY -->
+
+<section class="card">
+
+<h3>➕ Add Activity</h3>
+
+<div class="form-grid">
+
+<select id="activity">
+
+<option>💻 Coding</option>
+<option>📚 Study</option>
+<option>📖 Reading</option>
+<option>🏃 Exercise</option>
+<option>🧘 Meditation</option>
+<option>🎨 Creative Work</option>
+<option>🎸 Hobby</option>
+
+</select>
+
+<input
+type="date"
+id="activityDate">
+
+<input
+type="number"
+id="minutes"
+placeholder="Minutes">
+
+<select id="difficulty">
+
+<option value="1">
+Easy
+</option>
+
+<option value="2" selected>
+Medium
+</option>
+
+<option value="3">
+Hard
+</option>
+
+</select>
+
+<textarea
+id="notes"
+placeholder="Write notes...">
+</textarea>
+
+<button id="addBtn">
+Add Activity
+</button>
+
+</div>
+
+</section>
+
+<!-- DAILY GOALS -->
+
+<section class="card">
+
+<h3>🎯 Daily Goals</h3>
+
+<div class="goal-list">
+
+<label>
+<input type="checkbox">
+Study 1 Hour
+</label>
+
+<label>
+<input type="checkbox">
+Drink 8 Glasses Water
+</label>
+
+<label>
+<input type="checkbox">
+Read 20 Pages
+</label>
+
+<label>
+<input type="checkbox">
+Exercise 30 Minutes
+</label>
+
+</div>
+
+</section>
+
+<!-- WATER -->
+
+<section class="card">
+
+<h3>💧 Water Tracker</h3>
+
+<div class="water-section">
+
+<button onclick="addWater()">
++ Drink Water
+</button>
+
+<h2 id="waterCount">
+0 / 8 Glasses
+</h2>
+
+</div>
+
+</section>
+
+<!-- TIMER -->
+
+<section class="card">
+
+<h3>⏱ Focus Timer</h3>
+
+<div class="timer-box">
+
+<h1 id="timerDisplay">
+25:00
+</h1>
+
+<div class="timer-buttons">
+
+<button id="startTimer">
+Start
+</button>
+
+<button id="pauseTimer">
+Pause
+</button>
+
+<button id="resetTimer">
+Reset
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section class="card">
+
+<h3>🏆 Achievements</h3>
+
+<div id="badges">
+
+<div class="badge">
+🏁 Start Your Journey
+</div>
+
+</div>
+
+</section>
+
+<!-- SUMMARY -->
+
+<section class="card">
+
+<h3>📊 Today's Summary</h3>
+
+<div class="summary-grid">
+
+<div>
+<h2 id="todayXP">0</h2>
+<p>XP</p>
+</div>
+
+<div>
+<h2 id="todayActivities">0</h2>
+<p>Activities</p>
+</div>
+
+<div>
+<h2 id="todayMinutes">0</h2>
+<p>Minutes</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section class="card">
+
+<h3>📅 Activity Timeline</h3>
+
+<div id="history">
+
+No activity yet
+
+</div>
+
+</section>
+
+<!-- CHART -->
+
+<section class="card">
+
+<h3>📈 Weekly Analytics</h3>
+
+<div class="chart-container">
+
+<canvas id="chart"></canvas>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- POPUP -->
+
+<div id="popup">
+🏆 Achievement Unlocked
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
